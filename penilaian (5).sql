@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Dec 05, 2025 at 03:45 AM
+-- Generation Time: Dec 05, 2025 at 09:23 PM
 -- Server version: 10.4.32-MariaDB
 -- PHP Version: 8.2.12
 
@@ -314,7 +314,8 @@ CREATE TABLE `nilai` (
 INSERT INTO `nilai` (`Id_Nilai`, `Id_Jadwal`, `Id_Siswa`, `Nilai_UTS`, `Nilai_UAS`, `created_at`, `updated_at`) VALUES
 (1, 1, 2, 83, 88, '2025-12-01 05:34:16', '2025-12-01 05:34:44'),
 (2, 12, 2, 78, 84, '2025-12-01 09:37:27', '2025-12-01 09:37:27'),
-(3, 12, 3, 78, 87, '2025-12-01 22:48:37', '2025-12-01 22:48:37');
+(3, 12, 3, 78, 87, '2025-12-01 22:48:37', '2025-12-01 22:48:37'),
+(4, 1, 3, 76, 80, '2025-12-05 05:51:10', '2025-12-05 05:51:10');
 
 -- --------------------------------------------------------
 
@@ -343,7 +344,9 @@ INSERT INTO `nilai_harian` (`Id_NH`, `Id_Jadwal`, `Id_Siswa`, `Id_CP`, `Jenis`, 
 (1, 12, 2, 1, 'Ulangan Harian', '-', 85, '2025-11-29', '2025-11-29 08:18:03', '2025-11-29 08:34:06'),
 (2, 1, 2, 4, 'Ulangan Harian', '-', 84, '2025-12-01', '2025-12-01 05:15:50', '2025-12-01 05:25:50'),
 (3, 12, 3, 2, 'Ulangan Harian', '-', 90, '2025-12-02', '2025-12-01 22:45:28', '2025-12-01 22:45:28'),
-(4, 12, 2, 1, 'Ulangan Harian', NULL, 80, '2025-12-03', '2025-12-02 17:58:04', '2025-12-02 17:58:04');
+(4, 12, 2, 1, 'Ulangan Harian', NULL, 80, '2025-12-03', '2025-12-02 17:58:04', '2025-12-02 17:58:04'),
+(5, 15, 59, 4, 'Ulangan Harian', '-', 86, '2025-12-05', '2025-12-05 05:48:46', '2025-12-05 05:48:46'),
+(6, 1, 3, 4, 'Ulangan Harian', '-', 90, '2025-12-05', '2025-12-05 05:51:36', '2025-12-05 05:51:36');
 
 -- --------------------------------------------------------
 
@@ -492,7 +495,7 @@ CREATE TABLE `users` (
 
 INSERT INTO `users` (`Id_User`, `Id_Guru`, `NIP`, `password`, `role`, `created_at`, `updated_at`) VALUES
 (1, 1, '197901052006041008', '$2y$10$AzgL21/vnLq1KsSVpk7w/ekSN3Z6fSHfGqD.ZniMFu7csppYY8hsu', 'KepalaSekolah', '2025-11-25 21:23:25', '2025-12-04 08:37:36'),
-(2, 2, '5210311106', '$2y$10$By4PYfDx08jcW2fcAjoDauByHElFESPvjxKLm/Z8aMS7imsAKXBRW', 'Admin', '2025-11-25 21:23:25', '2025-12-04 19:43:28'),
+(2, 2, '5210311106', '$2y$10$7ApAEiahbCkESfwPHz7HHeCibNLAMbIlCBSqy4bATbCmFjlGqgGHO', 'Admin', '2025-11-25 21:23:25', '2025-12-05 05:18:13'),
 (3, 3, '197108092007012003', '$2y$10$yObwqnp4rba3LIU97kzgTu7NZNnyZA4OO.QUTQkE0Jb9GjP6TWU3K', 'WaliKelas', '2025-11-25 21:23:25', '2025-11-30 23:47:32'),
 (4, 4, '197309081998031007', '$2y$10$8VahPqqHqsXewvKREv8djOIyhUvJZlVBCmtuHQqz7UI30Us8FNXhG', 'WaliKelas', '2025-11-25 21:23:25', '2025-12-01 08:56:50'),
 (6, 30, '198605222023212016', '$2y$10$S6QCkVu5dGvodxW8l7sZ3eOJZAkDJVRB5nN466kmdu0Ibwh.wy4a.', 'WaliKelas', '2025-11-29 07:45:12', '2025-11-30 23:44:18'),
@@ -655,13 +658,13 @@ ALTER TABLE `migrations`
 -- AUTO_INCREMENT for table `nilai`
 --
 ALTER TABLE `nilai`
-  MODIFY `Id_Nilai` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4;
+  MODIFY `Id_Nilai` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=5;
 
 --
 -- AUTO_INCREMENT for table `nilai_harian`
 --
 ALTER TABLE `nilai_harian`
-  MODIFY `Id_NH` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=5;
+  MODIFY `Id_NH` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=7;
 
 --
 -- AUTO_INCREMENT for table `personal_access_tokens`

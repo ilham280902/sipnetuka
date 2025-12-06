@@ -72,7 +72,7 @@ class NilaiHarianController extends Controller
         $kelasList = Kelas::whereHas('jadwal', fn($q) => $q->where('Id_Guru', $guru->Id_Guru))->get();
         $siswaList = $request->kelas ? Siswa::where('Id_Kelas', $request->kelas)->get() : collect();
         $mapelGuru = Jadwal::where('Id_Guru', $guru->Id_Guru)->pluck('Id_Mapel');
-        $cpList = CpMapel::whereIn('Id_Mapel', $mapelGuru)->get();
+        $cpList = CPMapel::whereIn('Id_Mapel', $mapelGuru)->get();
         $jenisList = ['Tugas', 'PR', 'Kuis', 'Ulangan Harian', 'Remedial'];
 
         $baseRoute = $this->getBaseRoute();
