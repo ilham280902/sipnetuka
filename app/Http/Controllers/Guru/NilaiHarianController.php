@@ -7,7 +7,7 @@ use App\Models\NilaiHarian;
 use App\Models\Jadwal;
 use App\Models\Siswa;
 use App\Models\Kelas;
-use App\Models\CpMapel;
+use App\Models\CPMapel;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 
